@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/quantum-system-one.jpg" width="640" alt="IBM Quantum System One in Ehningen, Germany">
+  <img src="assets/quantum-computer.jpg" width="640" alt="Abstract quantum-computing microchip illustration">
 </p>
-
-<p align="center"><sub>Photo by IBM Research via <a href="https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg">Wikimedia Commons</a>; licensed under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized.</sub></p>
 
 <h1 align="center">BHM202</h1>
 
