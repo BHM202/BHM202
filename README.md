@@ -1,18 +1,21 @@
-# BHM202
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/90207245?v=4&amp;size=160" width="120" alt="BHM202's GitHub avatar">
+</p>
 
-**Bug Hunter | Security Researcher**
+<h1 align="center">BHM202</h1>
 
-Self-described focus areas: bug bounty hunting and security research.
+<p align="center"><strong>Bug Hunter · Security Researcher</strong></p>
 
-## Focus areas
+## Focus
 
-- Bug bounty hunting
-- Security research
+Bug bounty hunting and security research.
 
 ## Selected technologies
 
-HTML · CSS · Bootstrap · JavaScript · TypeScript · Python · Go · Lua · SCSS · Linux · Bash · Git · Kali Linux
+- **Programming:** JavaScript, TypeScript, Python, Go, Lua
+- **Web:** HTML, CSS, Bootstrap, SCSS
+- **Systems and tools:** Linux, Bash, Git, Kali Linux
 
 ## Public work
 
-- [FARBODxME](https://github.com/BHM202/FARBODxME) — public repository
+- [FARBODxME](https://github.com/BHM202/FARBODxME) — public fork.
