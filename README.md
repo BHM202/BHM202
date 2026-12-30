@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ion-trap-quantum-computer.jpg" width="640" alt="Photograph of a real ion-trap quantum processor">
+  <img src="assets/quantum-computing-apparatus.jpg" width="640" alt="Photograph of a trapped-ion quantum-computing apparatus">
 </p>
 
 <h1 align="center">BHM202</h1>
