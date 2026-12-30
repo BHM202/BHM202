@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/90207245?v=4&amp;size=160" width="120" alt="BHM202's GitHub avatar">
+  <img src="assets/quantum-system-one.jpg" width="640" alt="IBM Quantum System One in Ehningen, Germany">
 </p>
+
+<p align="center"><sub>Photo by IBM Research via <a href="https://commons.wikimedia.org/wiki/File:IBM_Q_system_(Fraunhofer_2).jpg">Wikimedia Commons</a>; licensed under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized.</sub></p>
 
 <h1 align="center">BHM202</h1>
 
